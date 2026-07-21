@@ -1,0 +1,32 @@
+<idea-plugin>
+    <id>com.hakalab.karate-dojo</id>
+    <name>Karate Dojo</name>
+    <version>1.0.1</version>
+    <vendor email="farias3felipe@gmail.com" url="https://github.com/hakalab">Felipe Farias A.</vendor>
+
+    <description><![CDATA[
+    AI-powered companion for Karate Framework: agent chat, feature generation from curl/contracts,
+    feature analysis, and local mock server. Supports Gemini, OpenAI, Claude and Ollama.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.lang</depends>
+    <depends>com.intellij.modules.jcef</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="Karate Dojo"
+                    anchor="right"
+                    factoryClass="com.hakalab.karate.KarateToolWindowFactory"
+                    icon="/icons/karate.svg"/>
+        <applicationService serviceImplementation="com.hakalab.karate.settings.KarateSettings"/>
+    </extensions>
+
+    <actions>
+        <action id="KarateDojo.AnalyzeFeature"
+                class="com.hakalab.karate.actions.AnalyzeFeatureAction"
+                text="Karate Dojo: Analizar Feature"
+                description="Analiza el feature abierto con IA">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>

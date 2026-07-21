@@ -1,0 +1,30 @@
+# === Node / VS Code Extension ===
+node_modules/
+dist/
+*.vsix
+.vscode-test/
+
+# === IntelliJ / Gradle ===
+.gradle/
+build/
+.idea/
+*.iml
+out/
+local.properties
+
+# === OS ===
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# === Logs ===
+*.log
+npm-debug.log*
+
+# === Environment / Secrets ===
+.env
+.env.local
+
+# === Compiled output ===
+*.js.map

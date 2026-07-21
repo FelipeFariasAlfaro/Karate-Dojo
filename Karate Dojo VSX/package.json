@@ -1,0 +1,101 @@
+{
+  "name": "karate-dojo",
+  "displayName": "Karate Dojo",
+  "description": "AI-powered companion for Karate Framework: agent chat, feature generation from curl/contracts, feature analysis, and local mock server.",
+  "version": "1.0.1",
+  "publisher": "hakalab",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Testing",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "karate",
+    "api testing",
+    "bdd",
+    "mock server",
+    "ai"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "karate-dojo",
+          "title": "Karate Dojo",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "karate-dojo": [
+        {
+          "type": "webview",
+          "id": "karateDojo.mainView",
+          "name": "Karate Dojo"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "karateDojo.openPanel",
+        "title": "Karate Dojo: Abrir Panel"
+      },
+      {
+        "command": "karateDojo.analyzeCurrentFile",
+        "title": "Karate Dojo: Analizar Feature Activo"
+      }
+    ],
+    "configuration": {
+      "title": "Karate Dojo",
+      "properties": {
+        "karateDojo.provider": {
+          "type": "string",
+          "default": "gemini",
+          "enum": ["gemini", "openai", "anthropic", "ollama"],
+          "description": "Proveedor de IA a utilizar."
+        },
+        "karateDojo.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "API Key del proveedor de IA seleccionado."
+        },
+        "karateDojo.model": {
+          "type": "string",
+          "default": "gemini-2.0-flash",
+          "description": "Modelo a utilizar (ej: gemini-2.0-flash, gpt-4o, claude-sonnet-4-20250514)."
+        },
+        "karateDojo.baseUrl": {
+          "type": "string",
+          "default": "",
+          "description": "URL base personalizada (opcional, para Ollama o proxies)."
+        },
+        "karateDojo.mockServerPort": {
+          "type": "number",
+          "default": 9876,
+          "description": "Puerto para el mock server local."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "webpack",
+    "watch": "webpack --watch",
+    "package": "webpack --mode production --devtool hidden-source-map",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.4.0",
+    "webpack": "^5.90.0",
+    "webpack-cli": "^5.1.4"
+  }
+}
