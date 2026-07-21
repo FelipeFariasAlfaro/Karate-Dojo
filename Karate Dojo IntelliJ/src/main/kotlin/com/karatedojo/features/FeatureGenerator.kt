@@ -1,7 +1,7 @@
-package com.hakalab.karate.features
+package com.karatedojo.features
 
-import com.hakalab.karate.ai.AiProvider
-import com.hakalab.karate.knowledge.KarateKnowledge
+import com.karatedojo.ai.AiProvider
+import com.karatedojo.knowledge.KarateKnowledge
 
 class FeatureGenerator(private val ai: AiProvider, private val knowledge: KarateKnowledge) {
     fun generate(input: String, inputType: String, additionalContext: String = ""): String {

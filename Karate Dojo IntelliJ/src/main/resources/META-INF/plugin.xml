@@ -1,5 +1,5 @@
 <idea-plugin>
-    <id>com.hakalab.karate-dojo</id>
+    <id>com.karatedojo</id>
     <name>Karate Dojo</name>
     <version>1.0.1</version>
     <vendor email="farias3felipe@gmail.com" url="https://www.linkedin.com/in/felipefariasalfaro/">Felipe Farias</vendor>
@@ -16,14 +16,14 @@
     <extensions defaultExtensionNs="com.intellij">
         <toolWindow id="Karate Dojo"
                     anchor="right"
-                    factoryClass="com.hakalab.karate.KarateToolWindowFactory"
+                    factoryClass="com.karatedojo.KarateToolWindowFactory"
                     icon="/icons/karate.svg"/>
-        <applicationService serviceImplementation="com.hakalab.karate.settings.KarateSettings"/>
+        <applicationService serviceImplementation="com.karatedojo.settings.KarateSettings"/>
     </extensions>
 
     <actions>
         <action id="KarateDojo.AnalyzeFeature"
-                class="com.hakalab.karate.actions.AnalyzeFeatureAction"
+                class="com.karatedojo.actions.AnalyzeFeatureAction"
                 text="Karate Dojo: Analizar Feature"
                 description="Analiza el feature abierto con IA">
             <add-to-group group-id="EditorPopupMenu" anchor="last"/>

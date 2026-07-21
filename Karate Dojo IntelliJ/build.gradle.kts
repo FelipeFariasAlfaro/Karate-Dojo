@@ -4,7 +4,7 @@ plugins {
     id("org.jetbrains.intellij") version "1.17.2"
 }
 
-group = "com.hakalab"
+group = "com.karatedojo"
 version = "1.0.1"
 
 repositories {

@@ -64,4 +64,3 @@ All notable changes to Karate Dojo will be documented in this file.
 ## Authors
 
 - Felipe Farias A. — farias3felipe@gmail.com
-- [Haka Lab](https://hakalab.com)

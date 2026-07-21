@@ -1,4 +1,4 @@
-package com.hakalab.karate.mock
+package com.karatedojo.mock
 
 import com.sun.net.httpserver.HttpExchange
 import com.sun.net.httpserver.HttpServer

@@ -1,4 +1,4 @@
-package com.hakalab.karate.settings
+package com.karatedojo.settings
 
 import com.intellij.openapi.application.ApplicationManager
 import com.intellij.openapi.components.PersistentStateComponent

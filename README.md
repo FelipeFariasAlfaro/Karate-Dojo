@@ -117,7 +117,7 @@ Karate Dojo/
     ├── build.gradle.kts          # Build configuration
     ├── settings.gradle.kts
     ├── src/main/
-    │   ├── kotlin/com/hakalab/karate/
+    │   ├── kotlin/com/karatedojo/
     │   │   ├── KarateToolWindowFactory.kt
     │   │   ├── actions/          # IDE actions
     │   │   ├── settings/         # Plugin settings
@@ -137,5 +137,3 @@ MIT License — Created by Felipe Farias A.
 
 - Email: farias3felipe@gmail.com
 - LinkedIn: [linkedin.com/in/felipefariasalfaro](https://www.linkedin.com/in/felipefariasalfaro/)
-
-Open Source project by [Haka Lab](https://hakalab.com).

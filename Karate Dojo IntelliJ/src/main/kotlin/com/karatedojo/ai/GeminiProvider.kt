@@ -1,4 +1,4 @@
-package com.hakalab.karate.ai
+package com.karatedojo.ai
 
 import com.google.gson.Gson
 

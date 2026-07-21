@@ -1,4 +1,4 @@
-package com.hakalab.karate
+package com.karatedojo
 
 object WebviewHtml {
     fun getContent(): String {

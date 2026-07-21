@@ -1,10 +1,10 @@
-package com.hakalab.karate
+package com.karatedojo
 
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.wm.ToolWindow
 import com.intellij.openapi.wm.ToolWindowFactory
 import com.intellij.ui.content.ContentFactory
-import com.hakalab.karate.bridge.MessageHandler
+import com.karatedojo.bridge.MessageHandler
 
 class KarateToolWindowFactory : ToolWindowFactory {
     override fun createToolWindowContent(project: Project, toolWindow: ToolWindow) {

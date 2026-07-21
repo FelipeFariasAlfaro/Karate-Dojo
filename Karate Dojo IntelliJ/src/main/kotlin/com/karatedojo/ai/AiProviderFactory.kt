@@ -1,6 +1,6 @@
-package com.hakalab.karate.ai
+package com.karatedojo.ai
 
-import com.hakalab.karate.settings.KarateSettings
+import com.karatedojo.settings.KarateSettings
 
 object AiProviderFactory {
     fun create(settings: KarateSettings.State): AiProvider {

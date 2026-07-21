@@ -1,4 +1,4 @@
-package com.hakalab.karate.knowledge
+package com.karatedojo.knowledge
 
 import kotlin.math.ln
 import kotlin.math.sqrt

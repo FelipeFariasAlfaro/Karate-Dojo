@@ -1,16 +1,16 @@
-package com.hakalab.karate.bridge
+package com.karatedojo.bridge
 
 import com.google.gson.Gson
 import com.google.gson.JsonObject
 import com.intellij.openapi.application.ApplicationManager
 import com.intellij.openapi.fileEditor.FileEditorManager
 import com.intellij.openapi.project.Project
-import com.hakalab.karate.ai.AiProviderFactory
-import com.hakalab.karate.features.FeatureAnalyzer
-import com.hakalab.karate.features.FeatureGenerator
-import com.hakalab.karate.knowledge.KarateKnowledge
-import com.hakalab.karate.mock.MockServer
-import com.hakalab.karate.settings.KarateSettings
+import com.karatedojo.ai.AiProviderFactory
+import com.karatedojo.features.FeatureAnalyzer
+import com.karatedojo.features.FeatureGenerator
+import com.karatedojo.knowledge.KarateKnowledge
+import com.karatedojo.mock.MockServer
+import com.karatedojo.settings.KarateSettings
 
 class MessageHandler(private val project: Project, private val browser: Any) {
     private val gson = Gson()

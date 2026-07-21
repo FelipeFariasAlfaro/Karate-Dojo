@@ -1,4 +1,4 @@
-package com.hakalab.karate.ai
+package com.karatedojo.ai
 
 class OpenAiProvider(private val apiKey: String, private val model: String, baseUrl: String = "") : AiProvider {
     private val base = (baseUrl.ifBlank { "https://api.openai.com" }).trimEnd('/')

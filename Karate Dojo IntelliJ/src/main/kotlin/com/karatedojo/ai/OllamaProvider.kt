@@ -1,4 +1,4 @@
-package com.hakalab.karate.ai
+package com.karatedojo.ai
 
 class OllamaProvider(private val model: String, baseUrl: String = "") : AiProvider {
     private val base = (baseUrl.ifBlank { "http://localhost:11434" }).trimEnd('/')

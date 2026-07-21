@@ -1,4 +1,4 @@
-package com.hakalab.karate.knowledge
+package com.karatedojo.knowledge
 
 object KarateDocsData {
     data class Doc(val title: String, val content: String)

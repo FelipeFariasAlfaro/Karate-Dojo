@@ -1,4 +1,4 @@
-package com.hakalab.karate.ai
+package com.karatedojo.ai
 
 interface AiProvider {
     fun chat(system: String, user: String): String
