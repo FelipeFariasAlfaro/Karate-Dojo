@@ -2,7 +2,7 @@
     <id>com.hakalab.karate-dojo</id>
     <name>Karate Dojo</name>
     <version>1.0.1</version>
-    <vendor email="farias3felipe@gmail.com" url="https://github.com/hakalab">Felipe Farias A.</vendor>
+    <vendor email="farias3felipe@gmail.com" url="https://www.linkedin.com/in/felipefariasalfaro/">Felipe Farias</vendor>
 
     <description><![CDATA[
     AI-powered companion for Karate Framework: agent chat, feature generation from curl/contracts,

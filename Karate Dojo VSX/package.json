@@ -2,9 +2,10 @@
   "name": "karate-dojo",
   "displayName": "Karate Dojo",
   "description": "AI-powered companion for Karate Framework: agent chat, feature generation from curl/contracts, feature analysis, and local mock server.",
-  "version": "1.0.1",
-  "publisher": "hakalab",
+  "version": "1.0.2",
+  "publisher": "KarateDojo",
   "license": "MIT",
+  "icon": "resources/icon.png",
   "engines": {
     "vscode": "^1.85.0"
   },
